@@ -16,4 +16,4 @@ windows 64비트(리눅스는 실행파일 따로 제공 안됨)
 쉬프트 + f 로 정해진 글자 바꾸기 
 
 
-<iframe src="https://github.com/sponsors/Shai0717/card" title="Sponsor Shai0717" height="225" width="600" style="border: 0;"></iframe>
+[![GitHub Sponsors](https://img.shields.io/github/sponsors/Shai0717?style=flat&logo=githubsponsors&color=ea4aaa)](https://github.com/sponsors/Shai0717)
